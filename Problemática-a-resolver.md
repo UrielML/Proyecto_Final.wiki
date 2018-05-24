@@ -9,7 +9,7 @@ Solo existen tres estados, Baja California Sur y Tabasco, donde el número aprob
  
 
 
-Cabe señalar que, aunque estos estados son los que tienen los resultados menos alarmantes, siguen presentando altos niveles de sanción (30%, 41% y 48% —en CDMX, la proporción de sanción es incluso mayor que la de aprobación).
+Cabe señalar que, aunque estos estados son los que tienen los resultados menos alarmantes, siguen presentando altos niveles de sanción (30%, 41% y 48% en CDMX, la proporción de sanción es incluso mayor que la de aprobación).
 
  
 
