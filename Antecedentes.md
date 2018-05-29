@@ -32,4 +32,3 @@ Sonora: 45%
 Con los últimos datos que se  cuentan, se puede ver que en este momento casi un 30% de todas las gasolineras del país tienen por lo menos una manguera inmovilizada, 30% han sido verificadas y no tienen problema y en 3% del total de gasolineras del país se realizó una visita que no fue permitida por el personal. Al día de hoy existen mapeadas 4 mil 621 gasolineras donde no se ha llevado a cabo una verificación en los últimos dos años.
 
 
-Gráficas
