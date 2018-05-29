@@ -1,6 +1,14 @@
 **INDICE**
 --
 1. [Introducción](https://github.com/UrielML/Proyecto_Final/wiki/Introducci%C3%B3n)
+    1. Descripcion del problema
+    1. Marco teórico.
+    1. Propuesta de solución
+        1. Descripcion
+        1. Diferenciador
+        1. Validación de la idea
+        1. Objetivo
+        6. Meta
 2. [Antecedentes](https://github.com/UrielML/Proyecto_Final/wiki/Antecedentes)
 3. [Justificación](https://github.com/UrielML/Proyecto_Final/wiki/Justificaci%C3%B3n)
 4. [Alcances y limitaciones](https://github.com/UrielML/Proyecto_Final/wiki/Alcances-y-limitaciones)
