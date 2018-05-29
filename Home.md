@@ -1,7 +1,7 @@
 **INDICE**
 --
 1. [Introducción](https://github.com/UrielML/Proyecto_Final/wiki/Introducci%C3%B3n)
-    1. Descripcion del problema
+    1. [Descripcion del problema](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n-del-Problema)
     1. Marco teórico.
     1. Propuesta de solución
         1. Descripcion
