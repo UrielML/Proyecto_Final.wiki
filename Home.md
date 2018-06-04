@@ -5,8 +5,7 @@
     1. [Marco teórico](https://github.com/UrielML/Proyecto_Final/wiki/Marco-te%C3%B3rico)
     1. [Propuesta de solución](https://github.com/UrielML/Proyecto_Final/wiki/Propuesta-de-Solución)
         a. [Descripcion](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n)
-        b. [Diferenciador] https://github.com/UrielML/Proyecto_Final/wiki/b).-Diferenciador
-        c. Validación de la idea
+        b. [Diferenciador](https://github.com/UrielML/Proyecto_Final/wiki/b).-Diferenciador)
         d. Objetivo
         e. Meta
 2. [Antecedentes](https://github.com/UrielML/Proyecto_Final/wiki/Antecedentes)
