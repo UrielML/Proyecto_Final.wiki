@@ -4,8 +4,8 @@
     1. [Descripcion del problema](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n-del-Problema)
     1. [Marco teórico](https://github.com/UrielML/Proyecto_Final/wiki/Marco-te%C3%B3rico)
     1. [Propuesta de solución](https://github.com/UrielML/Proyecto_Final/wiki/Propuesta-de-Solución)
-        1. [Descripcion](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n)
-        1. [Diferenciador](https://github.com/UrielML/Proyecto_Final/wiki/b).-Diferenciador)
+        1. [Descripción](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n)
+        1. [Diferenciador]
         1. [Validación del proyecto]
         1. [Objetivo]
         1. [Meta]
