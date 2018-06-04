@@ -1,0 +1,1 @@
+c. Validación del proyecto
