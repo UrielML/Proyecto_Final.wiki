@@ -6,3 +6,6 @@ la cual se puedan hacer denuncias que las gasolineras que cometan alguna neglige
 a personas jóvenes como adultas a que conozcan cual es la realidad con respecto a sus recargas de gasolina, así como saber cuales son las mejores 
 estaciones de servicio de su localidad y también de tener la capacidad de calificarlas con respecto a su desempeño y en caso de que requiera realizar
 una denuncia, poder hacerlo a través de este proyecto.
+
+# b). Diferenciador
+
