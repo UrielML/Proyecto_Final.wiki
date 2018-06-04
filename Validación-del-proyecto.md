@@ -1,1 +1,1 @@
-c. Validación del proyecto
+## c. Validación del proyecto
