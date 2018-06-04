@@ -8,7 +8,7 @@
         1. [Diferenciador](https://github.com/UrielML/Proyecto_Final/wiki/Diferenciador)
         1. [Validación del proyecto](https://github.com/UrielML/Proyecto_Final/wiki/Validaci%C3%B3n-del-proyecto)
         1. [Objetivo](https://github.com/UrielML/Proyecto_Final/wiki/Objetivo)
-        1. Meta
+        1. [Metas](https://github.com/UrielML/Proyecto_Final/wiki/Metas)
 2. [Antecedentes](https://github.com/UrielML/Proyecto_Final/wiki/Antecedentes)
 3. [Justificación](https://github.com/UrielML/Proyecto_Final/wiki/Justificaci%C3%B3n)
 4. [Alcances y limitaciones](https://github.com/UrielML/Proyecto_Final/wiki/Alcances-y-limitaciones)
