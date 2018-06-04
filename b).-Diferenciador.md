@@ -1,0 +1,1 @@
+Dentro del factor diferenciador de este proyecto en comparación a otros del mismo campo que ya existen en el mercado, será el uso de un sensor arduino que ayude a calcular correctamente los litros de gasolina con los que se esta llenando el automóvil.
