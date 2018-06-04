@@ -4,9 +4,11 @@
   como por ejemplo la aplicación Zenzzer de la empresa Zenzzer SAPI de CV que promete 
   medir la cantidad de gasolina en tiempo real  según esta es capaz de medir este liquido, 
   aunque no esta claro como exactamente, si lo hace través de un dispositivo o algún gadget 
-  adicional a la aplicación que ellos tienen, Zenzzer es una red social que se encarga de
-  conectar a los automovilistas que entre sus funciones puedes encontrar las mejores 
-  gasolineras en el mapa, fíltralas por marca y precio.
+  adicional a la aplicación que ellos tienen.
+
+  Zenzzer es una red social que se encarga de conectar a los automovilistas que entre sus 
+  funciones puedes encontrar las mejores gasolineras en el mapa, fíltralas por marca y precio.
+  
   Esta aplicación es desarrollada en aquí en México por lo cual ya está en la tienda oficial
   de Android y Apple   es importante mencionar que esta no teniendo costo para el publico. 
 
@@ -17,7 +19,9 @@
   través de una gráfica en la que te podrás dar cuenta en qué momento hiciste mal uso del
   acelerador o freno, o si tu déficit de gasolina se debe a un problema en el auto, es 
   importante mencionar que esta aplicación esta más orientada a funcionalidad de auto en 
-  rendimiento pero entre sus características es medir el combustible pero atreves rendimiento
-  Está disponible para dispositivos con Android, iOS y Windows Mobile; su descarga es 
-  gratuita para la versión de entrada, la versión Pro, que es la que te permite hacer 
+  rendimiento pero entre sus características es medir el combustible pero atreves rendimiento.
+
+  Está aplicacion esta disponible para dispositivos con Android, iOS y Windows Mobile;
+  su descarga es gratuita para la versión de entrada o de prueba mientras que para
+  la versión Pro, que es la que te permite hacer 
   más cosas el costo de esta aplicación es de aproximadamente 50 pesos. 
