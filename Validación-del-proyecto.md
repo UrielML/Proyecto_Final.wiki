@@ -8,5 +8,9 @@
 ###  3) Porcentajes del sexo de las personas que fueron encuestadas
 ![Sexo](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/sexo_encuestados.png)
 
-###  3) Resultados de la primer pregunta de la encuesta
+###  4) Resultados de la primer pregunta de la encuesta
 ![Pregunta 1](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica1.png)
+
+###  5) Resultados de la segunda pregunta de la encuesta
+![Pregunta 2](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica2_ingresos.png)
+
