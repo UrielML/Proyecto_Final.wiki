@@ -20,12 +20,19 @@
 ###  7) Resultados de la cuarta pregunta de la encuesta
 ![Pregunta 4](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica4_transportes_comubustible.png)
 
-###  8) Resultados de la quinta pregunta de la encuesta
+###  8) Resultados de la quinta pregunta de la encuesta.
 ![Pregunta 5](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica5.png)
 
 
-###  9) Resultados de la sexta pregunta de la encuesta
+###  9) Resultados de la sexta pregunta de la encuesta.
 ![Pregunta 6](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica6.png)
 
 ###  10) Resultados del procentaje de reportes que los conductores hayan hecho algúna vez en su vida
 ![Pregunta 7](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica7.png)
+
+
+###  11) Resultados del porcentaje de interés que existe acerca de esta aplicación.
+![Pregunta 8](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica8.png)
+
+###  12) Resultados del porcentaje de interés aceptación a que la aplicación fuera de paga.
+![Pregunta 9](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica9_aceptaci%C3%B3n.png)
