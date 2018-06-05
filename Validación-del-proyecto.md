@@ -14,3 +14,8 @@
 ###  5) Resultados de la segunda pregunta de la encuesta
 ![Pregunta 2](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica2_ingresos.png)
 
+###  6) Resultados de la tercera pregunta de la encuesta
+![Pregunta 3](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica3_tipos_transporte.png)
+
+###  7) Resultados de la cuarta pregunta de la encuesta
+![Pregunta 4](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica4_transportes_comubustible.png)
