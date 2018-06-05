@@ -21,8 +21,7 @@
 ![Pregunta 4](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica4_transportes_comubustible.png)
 
 ###  8) Resultados de la quinta pregunta de la encuesta
-![Pregunta 5]
-https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica5.png)
+![Pregunta 5](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica5.png)
 
 
 ###  9) Resultados de la sexta pregunta de la encuesta
