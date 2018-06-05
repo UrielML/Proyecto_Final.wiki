@@ -1,5 +1,5 @@
 # c. Validación del proyecto
-###  1) Porcentajes de la encuesta del rango de edades de las personas que fueron encuestadas.
+###  1) Porcentajes del rango de edades de las personas que fueron encuestadas.
 ![Rango de edades](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica_rango_edades.png)
 
 ###  2) Porcentajes de la ocupación de las personas que fueron encuestadas.
