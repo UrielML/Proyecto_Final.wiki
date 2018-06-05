@@ -26,3 +26,6 @@
 
 ###  9) Resultados de la sexta pregunta de la encuesta
 ![Pregunta 6](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica6.png)
+
+###  10) Resultados del procentaje de reportes que los conductores hayan hecho algúna vez en su vida
+![Pregunta 7](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica7.png)
