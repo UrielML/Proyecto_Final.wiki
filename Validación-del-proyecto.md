@@ -1,7 +1,7 @@
 # c. Validación del proyecto
 Para poder ver el grado de aceptación del proyecto por parte de la sociedad. Se recabó una encuesta de 10 preguntas de opción múltiple para poder graficar los resultados.
 ###  1) Como se puede ver, aquí se observan los porcentajes del rango de edades de las personas que fueron encuestadas.
-El rango de edades de las personas que participaron en esta encuesta, esta entre 12 y 56 años. El rango de edad en el que obtuvimos más personas está entre 20 y 46.
+El rango de edades de las personas que participaron en esta encuesta, esta entre 12 y 56 años.
 ![Rango de edades](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica_rango_edades.png)
 ###  2) Porcentajes de la ocupación de las personas que fueron encuestadas.
 ![Ocupaciones](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/encuestas/grafica_ocupaciones_encuestados.png)
