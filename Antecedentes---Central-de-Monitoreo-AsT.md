@@ -1,0 +1,3 @@
+Es una aplicación que cuenta con dos botones principales "Peligro" y "Salud", el detalle que se encuentra esque la persona puede dejar el celular en manos de niños menores y ellos enviar varias alertas falsas sin encontrarse en peligro. Aparte que no incluye una comunidad en la cual se pueda comentar sobre comportamientos extraños dentro de su zona.
+
+En donde el PLUS de la aplicación seria el tener la comunidad y que solo si te encuentras en tu zona cordinada, se activen los botones.
