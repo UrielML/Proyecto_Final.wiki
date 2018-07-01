@@ -16,8 +16,7 @@ Como se sabe, la delincuencia en México crece exponencial mente con el paso de 
 ![Gráfica](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/grafica_incidencia_delitos/incidencia_secuestro/gr%C3%A1fica_secuestros_hidalgo.png)
 
 ## Comparación de porcentaje de incidencia de secuestros en los municipios del estado de Hidalgo
-![Gráfica]
-(https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/grafica_incidencia_delitos/incidencia_secuestro/porcentajes_secuestro_municipio.png)
+![Gráfica](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/grafica_incidencia_delitos/incidencia_secuestro/porcentajes_secuestro_municipio.png)
 
 En cuanto a los delitos se dan en las colonias del municipio, por lo general las formas de como poder auxiliarse en cuanto se presentan estos casos, muchas veces no llegan a ser las adecuadas para brindarles ayuda en el momento específico, como por ejemplo los grupos de Whatsapp, que no siempre se ocupan con la seriedad necesaria. El tiempo del que se dispone en una situación de emergencia  es crucial, identificarse, señalar una ubicación y poder explicar cual es la emergencia en cuestión, resulta complicado para poder actuar rápidamente. 
 Se investigaron aplicaciones que servirían de ayuda para estos casos. 
