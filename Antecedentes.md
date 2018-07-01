@@ -4,7 +4,7 @@ Como se sabe, la delincuencia en México crece exponencial mente con el paso de 
 
 ![Gráfica](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/grafica_incidencia_delitos/incidencia_robos_casa/gr%C3%A1fica_roboscasa_hidalgo.png)
 
-#Porcentajes de incidencia de robos a casas en los municipios del estado de Hidalgo
+# Porcentaje de incidencia de robos a casas en los municipios del estado de Hidalgo
 ![Gráfica](https://github.com/UrielML/Proyecto_Final/blob/master/docs/images/grafica_incidencia_delitos/incidencia_robos_casa/porcentajes_robosacasa_municipio.png)
 
 Se encontró una aplicación llamada "Haus" la cual básicamente es una red social para mantener en contacto a los vecinos que viven en zonas inseguras o bajo circunstancias que ponen en peligro la vida de la comunidad, también sirve para desastres naturales,  permite saber novedades de lo que sucede en el barrio y usan un botón de pánico para las situaciones peligrosas. Lo que se busca realizar es una aplicación móvil que ayude  en estos casos para actuar adecuadamente de acuerdo al tipo de situación que se presente en dicho momento y para que los miembros de alguna colonia se encuentre comunicados entre ellos para poder actuar adecuadamente. En lo que el proyecto innovará respecto a la aplicación que se encontró, será en que a su vez tendrá una aplicación web en la que el "presidente de la colonia" se encargará de dar de alta los avisos y situaciones mediante esta plataforma, tendrá un sistema de soporte a aquellos usuarios interesados en este proyecto, tendrá un botón de pánico y también contará con la posibilidad de marcar directamente a cualquier teléfono de emergencia según sea el servicio que se necesite.
