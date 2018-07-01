@@ -25,7 +25,7 @@ Se encontró una aplicación llamada "Haus" la cual básicamente es una red soci
 Aplicaciones - Central de Monitoreo AsT
 
 Es una aplicación que cuenta con dos botones principales "Peligro" y "Salud"
-![Aplicacion](https://github.com/UrielML/Proyecto_Final/blob/master/docs/%20images/antecedentes/Screenshot_2018-07-01-01-17-22.png)
+![Aplicacion](https://github.com/UrielML/Proyecto_Final/blob/master/docs/%20images/antecedentes/Vista%20principal%20de%20aplicacion.png)
 
 El detalle esque la persona puede dejar el celular en manos de niños menores y ellos enviar varias alertas falsas sin encontrarse en peligro. Aparte que no incluye una comunidad en la cual se pueda comentar sobre comportamientos extraños dentro de su zona.
 En donde asignas contactos específicos para poder enviar tu situación actual
