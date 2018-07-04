@@ -25,3 +25,13 @@
   su descarga es gratuita para la versión de entrada o de prueba mientras que para
   la versión Pro, que es la que te permite hacer 
   más cosas el costo de esta aplicación es de aproximadamente 50 pesos. 
+
+Aplicaciones - Central de Monitoreo AsT
+
+![Aplicacion](https://github.com/UrielML/Proyecto_Final/blob/master/docs/%20images/antecedentes/Vista%20principal%20de%20aplicacion.png)
+
+Cuenta con dos botones principales "Peligro" y "Salud", al presionarlos manda la alerta del estado que presiones a los contactos que ingresas al comienzo. Los cuales son ingresados al inicio de la aplicación la cual pide 3 números de confianza.
+
+El detalle es que la persona puede dejar el celular en manos de niños menores y ellos enviar varias alertas falsas sin encontrarse en peligro. Aparte que no incluye una comunidad en la cual se pueda comentar sobre comportamientos extraños dentro de su zona o poder alertar a las autoridades.
+
+En donde el PLUS de la aplicación seria el tener la comunidad y que solo si te encuentras en tu zona coordinada, se activen los botones.
