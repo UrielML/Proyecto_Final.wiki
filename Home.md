@@ -6,7 +6,7 @@
     1. [Propuesta de solución](https://github.com/UrielML/Proyecto_Final/wiki/Propuesta-de-Solución)
         1. [Descripción](https://github.com/UrielML/Proyecto_Final/wiki/Descripci%C3%B3n)
         1. [Diferenciador](https://github.com/UrielML/Proyecto_Final/wiki/Diferenciador)
-        1. [Validación del proyecto](https://github.com/UrielML/Proyecto_Final/wiki/Encuesta-sobre-proyecto-de-aplicaci%C3%B3n-de-calificaci%C3%B3n-de-gasolineras)
+        1. [Validación del proyecto](https://github.com/UrielML/Proyecto_Final/wiki/Encuesta-sobre-proyecto-para-Red-de-Vecinos)
         1. [Objetivo](https://github.com/UrielML/Proyecto_Final/wiki/Objetivo)
         1. [Metas](https://github.com/UrielML/Proyecto_Final/wiki/Metas)
 2. [Antecedentes](https://github.com/UrielML/Proyecto_Final/wiki/Antecedentes)
