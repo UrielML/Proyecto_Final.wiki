@@ -1,30 +1,43 @@
 # Marco teórico
 
-  Actualmente existen una herramienta que permiten verificar el combustible que compras 
-  como por ejemplo la aplicación Zenzzer de la empresa Zenzzer SAPI de CV que promete 
-  medir la cantidad de gasolina en tiempo real  según esta es capaz de medir este liquido, 
-  aunque no esta claro como exactamente, si lo hace través de un dispositivo o algún gadget 
-  adicional a la aplicación que ellos tienen.
+  Actualmente existen una herramienta que permiten alertar a tus vecinos, Alerta vecino
+ es una aplicación de seguridad vecinal que te permite estar comunicado con tus vecinos, 
+abriendo un canal de comunicación y de participación ciudadana para diferentes escenarios 
+(seguridad, convocaciones a juntas vecinales, votaciones a mejoras y eventos sociales en la
+ cuadra, alerta amber, rastreo satelital, emergencia médica, etc.) 
 
-  Zenzzer es una red social que se encarga de conectar a los automovilistas que entre sus 
-  funciones puedes encontrar las mejores gasolineras en el mapa, fíltralas por marca y precio.
-  
-  Esta aplicación es desarrollada en aquí en México por lo cual ya está en la tienda oficial
-  de Android y Apple   es importante mencionar que esta no teniendo costo para el publico. 
+Se incorpora una Alarma Vecina que se activa desde el celular desde cualquier parte del
+ mundo, cuya función es disuadir a delincuente y no poner en riesgo tu integridad física.
 
 
+BOTÓN DE PANICO 
 
-  Otra herramienta es la aplicación OBD car Doctor esta aplicación hará un análisis en tiempo
-  real de tu auto. Medirá el rendimiento del motor y cuánto estás gastando en combustible a
-  través de una gráfica en la que te podrás dar cuenta en qué momento hiciste mal uso del
-  acelerador o freno, o si tu déficit de gasolina se debe a un problema en el auto, es 
-  importante mencionar que esta aplicación esta más orientada a funcionalidad de auto en 
-  rendimiento pero entre sus características es medir el combustible pero atreves rendimiento.
+Esta se usa en caso de tener una emergencia por delincuencia o sospecha, al presionar este
+ botón enviara información del usuario de quien activo la Alarma a los vecinos del grupo, se
+ activa la ALARMA VECINAL simultáneamente.
 
-  Está aplicacion esta disponible para dispositivos con Android, iOS y Windows Mobile;
-  su descarga es gratuita para la versión de entrada o de prueba mientras que para
-  la versión Pro, que es la que te permite hacer 
-  más cosas el costo de esta aplicación es de aproximadamente 50 pesos. 
+BOTÓN SOSPECHA 
+
+En caso de ver una persona sospechosa enviar un mensaje de sospecha a los vecino y estén alertas.
+
+BOTÓN EMERGENCIA MEDICA 
+
+En el caso que algún vecino necesite ayuda por causas de emergencia médica al presionar el botón 
+les notificara a sus vecino acudan a su auxilió)
+
+BOTÓN ASAMBLEA 
+
+En este módulo los colonos podrán poner a votaciones y acuerdos en relación a su vecindario temas 
+como son: Poda de Árboles, contratación de personal, convocar a reuniones, etc. 
+Evitando las llamada juntas.
+
+ALERTA AL 911
+
+Se Incorpora a nuestra aplicación un nueva funcionalidad que realiza un conexión directa a la central de policías de tu ciudad, con la complicación 991 México. 
+
+MONITOREO DE VIGILANTES.
+
+Con esta función es posible ver la posición exacta de los vigilantes de tu fraccionamiento o colonia. Con el fin de evaluar su desempeño y recibir las alertas del grupo y así sea mas eficaz en desempeñar sus labores.
 
 Aplicaciones - Central de Monitoreo AsT
 
