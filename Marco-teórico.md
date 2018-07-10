@@ -9,8 +9,7 @@ abriendo un canal de comunicación y de participación ciudadana para diferentes
 Se incorpora una Alarma Vecina que se activa desde el celular desde cualquier parte del
  mundo, cuya función es disuadir a delincuente y no poner en riesgo tu integridad física.
 
-![aplicación]
-(https://github.com/UrielML/Proyecto_Final/blob/master/docs/%20images/alerta%20vecinoscreen-1.png)
+![aplicación]                  (https://github.com/UrielML/Proyecto_Final/blob/master/docs/%20images/alerta%20vecinoscreen-1.png)
 
 BOTÓN DE PANICO 
 
