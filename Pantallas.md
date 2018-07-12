@@ -1,3 +1,4 @@
 No | Pagina | Complejidad      | Administrador | Cliente | Tiempo Desarrollo | Status | Fecha Inicio | Fecha Fin | asigacion | Revision | Descripcion
 ------- | ---------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------------------:
 1 | Index | baja | si | si | 3hrs | por desarrollar | hoy | mañana | tony |  | es la pagina principal en la que todos los usuarios se van a registrar
+2 1 | Login | baja | si | si | 2.5 hrs | por desarrollar | hoy | mañana | elias |  | módulo es la pagina principal en la que todos los usuarios se van a registrar
