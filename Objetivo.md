@@ -1,3 +1,4 @@
 # d). Objetivo
 
-Desarrollar e implementar una aplicación que sirva para orientar a los conductores de un autómovil, acerca del  consumo de gasolina  que tienen, y verificar si es correcto.
+
+Desarrollar e implementar una aplicación que sirva para orientar en crear una red entre vecinos, la cual pueda dar una mejor comunicación en dado caso de existir una persona sospechosa dar seguimiento.
