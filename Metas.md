@@ -1,5 +1,5 @@
 # e). Metas
 
-Orientar a los conductores de cuáles son las mejores gasolineras que están dentro de la localidad donde ellos viven.
-Proporcionar a los usuarios una plataforma que sirva para realizar quejas sobre el servicio de las gasolineras.
+Orientar a los vecinos en tener una mejor comunicación y sociedad, evitando inseguridad en las colonias en dado caso de ser asi contar con el apoyo de las autoridades para poder tener una comunidad mas segura.
+Lo que proporcionara que al utilizar la aplicacion las autoridades esten informadas de lo que esta sucediendo y los usuarios tengan la seguridad y herramienta para poder avisar entre vecinos.
 
