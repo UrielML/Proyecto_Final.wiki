@@ -31,7 +31,6 @@ usuario, al momento de hacer el cambio de contraseña.
 28 | Funciones | baja | si |  si | 3 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán observar las funciones que brindara la app móvil 
 29 | Contacto | baja | si |  si | 3 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el opositaran tener aseso a la información de contacto 
 30 | Instala la app | baja | si |  si | 3 hrs | por desarrollar | 20/07/2018 | 20/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán instalar la app móvil desde un enlace o también podría descargar la aplicación directamente 
-
 31 | ver el mapa  | media | si |  si | 7 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que estén registradas podrán observar el radio  del mapa al cual tienen acceso
 ----------------------------------
 # App Movile
