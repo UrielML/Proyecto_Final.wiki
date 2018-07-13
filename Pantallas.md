@@ -23,6 +23,7 @@ usuario, al momento de hacer el cambio de contraseña.
 20 | Soporte | media | no | si | 6 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para soporte a los usuarios
 21 | Manual de usuario | baja | si | si | 3 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para ayudar sobre la navegación del sistema a los administradores y usuarios.
 22 | Acerca De | baja | si | no | 35 min | por desarrollar | hoy | mañana | Elías |  | Página de guía que permite al lector entender la forma en que está organizado el sitio web.
+23 | Establecer peretero |media | si |  si | 8 hrs | por desarrollar | 16/07/2018 | 16/07/2018| Elías / antony | | Esta parte del modulo el cliente y administrador podrá establecer su perímetro para determinar a la zona perteneciente   
 
 ----------------------------------
 # App Movile
