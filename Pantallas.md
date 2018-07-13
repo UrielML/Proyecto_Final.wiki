@@ -1,7 +1,7 @@
 No | Pagina | Complejidad      | Administrador | Cliente | Tiempo Desarrollo | Status | Fecha Inicio | Fecha Fin | asigación | Revisión | Descripción
 ------- | ---------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------------------:
 1 | Index | baja | Si | Si | 3hrs | por desarrollar | hoy | mañana | Anthony |  | Es la pagina principal en la que todos los usuarios se van a registrar 
-2 | Login | baja | si | si | 2.5 hrs | por desarrollar | hoy | mañana | Elías |  | Módulo dentro del index (página principal  en la que todos los usuarios, tanto admin como usuario van a ingresar con su nombre de usuario y su contraseña para entrar al sistema
+2 | Login | baja | si | si | 2.5 hrs | por desarrollar | hoy | mañana | Elías |  | Módulo dentro del index (página principal  en la que todos los usuarios, tanto admin como usuario van a ingresar con su nombre de usuario y su contraseña para entrar al sistema 
 3 | Registro Usuarios | baja | si | si | 3.5 hrs | por desarrollar | hoy | mañana | Elías |  | Es la página principal en la que los usuarios y administrador van a registrarse para estar dados de alta al sistema
 4 | Usuarios registrados | media-baja | si | no | 5-7 hrs | por desarrollar | hoy | mañana | Elías/Anthony |  | Es la página en dónde el administrador podrá ver la lista de usuarios que se han dado de alta al sistema
 5 | Módulo de edición de usuarios registrados | media | si | no | 5-7 hrs | por desarrollar | hoy | mañana | Elías/Anthony |  | Es el módulo en dónde el administrador podrá editar los datos en específico de un usuario, el cual se encuentra en la página de visualización de usuarios registrados  
