@@ -1,0 +1,1 @@
+proponemos una aplicaron que permita alertar a los vecinos cuando ocurra un robo, cuando vean un sospechoso con un botón de pánico que permita alertas a los vecinos que estén dentro de la misma red vecinal todo esto con el fin de alertar a la seguridad publica de ser necesario y tener
