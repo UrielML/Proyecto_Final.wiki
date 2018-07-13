@@ -23,7 +23,11 @@ usuario, al momento de hacer el cambio de contraseña.
 20 | Soporte | media | no | si | 6 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para soporte a los usuarios
 21 | Manual de usuario | baja | si | si | 3 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para ayudar sobre la navegación del sistema a los administradores y usuarios.
 22 | Acerca De | baja | si | no | 35 min | por desarrollar | hoy | mañana | Elías |  | Página de guía que permite al lector entender la forma en que está organizado el sitio web.
-23 | Establecer peretero |media | si |  si | 8 hrs | por desarrollar | 16/07/2018 | 16/07/2018| Elías / antony | | Esta parte del modulo el cliente y administrador podrá establecer su perímetro para determinar a la zona perteneciente   
+23 | Establecer peretero |media | si |  si | 8 hrs | por desarrollar | 16/07/2018 | 16/07/2018| Elías / Antony | | Esta parte del modulo el cliente y administrador podrá establecer su perímetro para determinar a la zona perteneciente   
+24 | Modificar peretero |media | si |  si | 8 hrs | por desarrollar | 17/07/2018 | 17/07/2018| Elías / Antony | | Esta parte del modulo el cliente y administrador podrá modificar su perímetro para determinar a la zona perteneciente siempre y cuando este dentro de un radio balido 
+25 | Invitar vecinos  |media | si |  si | 8 hrs | por desarrollar | 18/07/2018 | 18/07/2018| Elías / Antony | | Esta parte del modulo el cliente y administrador podrá invitar a vecinos para formar parte de la red vecinal por medio de correo o numero telefónico
+26 | Beneficios | baja  | si |  si | 4 hrs | por desarrollar | 18/07/2018 | 18/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán observar los beneficios obtenidos por usar el servicio   
+  
 
 ----------------------------------
 # App Movile
@@ -45,3 +49,4 @@ No | Pagina | Complejidad | Administrador | Cliente | Tiempo Desarrollo | Status
 13 | Ver red | Alta | Si | Si | 8 hrs | por desarrollar | | | Uriel/Eustaqui | | Permite ver en un mapa a los usuarios en el perimetro
 14 | Alertar Peligro | Media | Si | Si | 3 hrs | por desarrollar | | | Uriel | Permite activar una alarma que contactara a la policia para que este alerta o patrulle la zona, e informara a toda la red de la situacion
 15 | Numeros de emergencia | Media | Si | Si | 3 hrs | por desarrollar | | | Eustaquio | | Permite a los usuarios ponerse en contacto con los numeros de emergencia
+
