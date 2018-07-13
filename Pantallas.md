@@ -27,8 +27,10 @@ usuario, al momento de hacer el cambio de contraseña.
 24 | Modificar peretero |media | si |  si | 8 hrs | por desarrollar | 17/07/2018 | 17/07/2018| Elías / Antony | | Esta parte del modulo el cliente y administrador podrá modificar su perímetro para determinar a la zona perteneciente siempre y cuando este dentro de un radio balido 
 25 | Invitar vecinos  |media | si |  si | 8 hrs | por desarrollar | 18/07/2018 | 18/07/2018| Elías / Antony | | Esta parte del modulo el cliente y administrador podrá invitar a vecinos para formar parte de la red vecinal por medio de correo o numero telefónico
 26 | Beneficios | baja  | si |  si | 4 hrs | por desarrollar | 18/07/2018 | 18/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán observar los beneficios obtenidos por usar el servicio   
-  
-
+27 | Preguntas frecuentes | baja | si |  si | 3 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán observar las preguntas mas frecuentes sobre el servicio
+28 | Funciones | baja | si |  si | 3 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán observar las funciones que brindara la app móvil 
+29 | Contacto | baja | si |  si | 3 hrs | por desarrollar | 19/07/2018 | 19/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el opositaran tener aseso a la información de contacto 
+30 | Instala la app | baja | si |  si | 3 hrs | por desarrollar | 20/07/2018 | 20/07/2018| Elías / antony | | Esta parte del modulo todas las personas que entran a visitar el sitio y podrán instalar la app móvil desde un enlace o también podría descargar la aplicación directamente  
 ----------------------------------
 # App Movile
 ----------------------------------
