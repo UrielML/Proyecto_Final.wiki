@@ -23,3 +23,24 @@ usuario, al momento de hacer el cambio de contraseña.
 20 | Soporte | media | no | si | 6 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para soporte a los usuarios
 21 | Manual de usuario | baja | si | si | 3 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para ayudar sobre la navegación del sistema a los administradores y usuarios.
 22 | Acerca De | baja | si | no | 35 min | por desarrollar | hoy | mañana | Elías |  | Página de guía que permite al lector entender la forma en que está organizado el sitio web.
+
+----------------------------------
+# App Movile
+----------------------------------
+No | Pagina | Complejidad | Administrador | Cliente | Tiempo Desarrollo | Status | Fecha Inicio | Fecha Fin | asigación | Revisión | Descripción
+------- | ---------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------------------:
+1 | SplashScreen | Baja | Si | Si | 10min | desarrollado | 16/06/17 | 16/06/17 | Uriel | | Es la pantalla splash que parecera con el logo de la aplicacion una barra de carga, aparecera al iniciar la aplicacion y al terminar se dirigira a la pantalla de login
+2 | Login | Alta | Si | Si | 3hrs | desarrollado | 16/06/17 | 16/06/17 | Uriel | | la pantalla nos permitira loguearnos con un usuario y contraseña, ademas tiene un boton para registrarse
+3 | Registrar usuario | Media | Si | Si | 30 min | por desarrollar | | | Uriel | | Permite registrar a los usuarios, los datos basicos, Nombre, Apellido, sexo, telefono, correo, usuario, contraseña, si es administrador o usuario, si es administrador le seguira una pantalla para dar regitrar gurpo vecinal de lo contrario el usuario elijira su grupo vecinal
+4 | Registrar perimetro | Alta | Si | No | 6 hrs 1 por desarrollar | | | Uriel/Eustaquio | | Permite al administrador dar de alta su grupo vecial, incluyendo la cerca perimetral
+5 | Pagina principal | Baja | Si | Si | 30 min | por desarrollar | | | Uriel | | Es la pagina que apraece despued de loguearse, mostrara el menu basico que incluye ver red vecinal, alertar peligro, numeros de emergencia
+6 | Menu administrador | baja | Si | No | 10min | por desarrollar | | | Uriel | | Menu que inluira: editar perfil, activar usuarios, editar perimetro, administrar usuarios, ver alertas, salir
+7 | Menu usuario | baja | No | Si | 10min | por desarrollar | | | Uriel | | Menu que incluira: editar perfil, ver alertas, salir
+8 | Editar perfil | media | Si | Si | 1 hr | por desarrollar | | | Eustaquio | | Permite modificar el perfil del usaurio, username, contraseña, telefono, correo.
+9 | Activar usuarios | media | Si | No | 2 hrs | por desarrollar | | | Eustaquio | | Permite al admiistrador activar cuentas de los suarios que se unieron a su red
+10 | Editar perimetro | media | Si | No | 3 hrs | por desarrollar | | | Uriel/Eustaquio | | Permite editar datos de la red, perimetro, red
+11 | Administrar Usuarios | media | Si | No | 2 hrs | por desarrollar | | | Eustaquio | | Permite ver los usuarios de la red, activarlos, desactivarlos, eliminarlos
+12 | Ver alertas | Alta | Si | Si | 3 hrs | por desarrollar | | | Uriel/Eustaquio | | Permite ver las alertas que se han realizado, cual fue el motivo de la alerta, quien la realizo, y en que momento se realizo
+13 | Ver red | Alta | Si | Si | 8 hrs | por desarrollar | | | Uriel/Eustaqui | | Permite ver en un mapa a los usuarios en el perimetro
+14 | Alertar Peligro | Media | Si | Si | 3 hrs | por desarrollar | | | Uriel | Permite activar una alarma que contactara a la policia para que este alerta o patrulle la zona, e informara a toda la red de la situacion
+15 | Numeros de emergencia | Media | Si | Si | 3 hrs | por desarrollar | | | Eustaquio | | Permite a los usuarios ponerse en contacto con los numeros de emergencia
