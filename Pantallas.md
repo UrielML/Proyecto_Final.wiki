@@ -51,5 +51,5 @@ No | Pagina | Complejidad | Administrador | Cliente | Tiempo Desarrollo | Status
 12 | Ver alertas | Alta | Si | Si | 3 hrs | por desarrollar | | | Uriel/Eustaquio | | Permite ver las alertas que se han realizado, cual fue el motivo de la alerta, quien la realizo, y en que momento se realizo
 13 | Ver red | Alta | Si | Si | 8 hrs | por desarrollar | | | Uriel/Eustaqui | | Permite ver en un mapa a los usuarios en el perimetro
 14 | Alertar Peligro | Media | Si | Si | 3 hrs | por desarrollar | | | Uriel | Permite activar una alarma que contactara a la policia para que este alerta o patrulle la zona, e informara a toda la red de la situacion
-15 | Numeros de emergencia | Media | Si | Si | 3 hrs | por desarrollar | | | Eustaquio | | Permite a los usuarios ponerse en contacto con los numeros de emergencia
+15 | Numeros de emergencia | Media | Si | Si | 3 hrs | por desarrollar | | | Eustaquio | | Permite a los usuarios ponerse en contacto con los numeros de emergencia 
 
