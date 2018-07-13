@@ -19,5 +19,7 @@ usuario, al momento de hacer el cambio de contraseña.
 16 | Rating de las colonias | media-alta | si | si | 8 hrs | por desarrollar | hoy | mañana | Elías/Anthony |  | Es la página donde el usuario podrá calificar las diferentes colonias dentro del perímetro de su correspondiente zona.
 17 | Información de contacto | media-baja | si | no | 9 hrs | por desarrollar | hoy | mañana | Elías/Anthony |  | Es la página donde se podrá visualizar una lista de números de teléfonos de emergencia de diferentes servicios y poder hacer uso de cualquiera de ellos en caso de que sea necesario. Cabe destacar que esta edición y actualización de los telefónos de contacto la hará únicamente el administrador para que posteriormente se visualice para el usuario en otra página.
 18 | Información de contacto | media-baja | si | si | 9 hrs | por desarrollar | hoy | mañana | Elías/Anthony |  | Es la página donde se podrá visualizar una lista de números de teléfonos de emergencia de diferentes servicios y poder hacer uso de cualquiera de ellos en caso de que sea necesario. Esta página será para que el usuario la pueda visualizar una vez que el administrador ya la haya realizado.
-
-
+19 | Soporte | media | si | no | 6 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para soporte a los administradores
+20 | Soporte | media | no | si | 6 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para soporte a los usuarios
+21 | Manual de usuario | baja | si | si | 3 hr | por desarrollar | hoy | mañana | Elías |  | Página que servirá para ayudar sobre la navegación del sistema a los administradores y usuarios.
+22 | Acerca De | baja | si | no | 35 min | por desarrollar | hoy | mañana | Elías |  | Página de guía que permite al lector entender la forma en que está organizado el sitio web.
